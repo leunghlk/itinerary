@@ -222,6 +222,32 @@
   .tbl .fee { color: var(--orange); font-weight: 700; white-space: nowrap; }
   .tbl .time { color: #1c5cab; font-weight: 700; white-space: nowrap; }
 
+  /* ---------- YOUTUBE ---------- */
+  .yt-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  a.yt {
+    display: flex; gap: 12px; align-items: center;
+    background: var(--surface-1);
+    border: 1px solid var(--hairline);
+    border-radius: 12px;
+    padding: 10px 12px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 1px 2px rgba(16,28,44,.05);
+  }
+  a.yt:hover { border-color: var(--blue); }
+  .yt .thumb { position: relative; flex: none; width: 132px; }
+  .yt .thumb img { width: 132px; height: 74px; object-fit: cover; border-radius: 8px; display: block; }
+  .yt .play {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
+    width: 30px; height: 21px; background: #ff0000; border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .yt .play::after { content: ""; border-left: 9px solid #fff; border-top: 5.5px solid transparent; border-bottom: 5.5px solid transparent; margin-left: 2px; }
+  .yt .thumb { display: block; }
+  .yt .tt { display: block; font-size: 13px; font-weight: 700; line-height: 1.38; }
+  .yt .ch { display: block; font-size: 11.5px; color: var(--ink-3); margin-top: 3px; }
+  .yt .url { display: block; font-size: 10.5px; color: #1c5cab; margin-top: 3px; font-family: ui-monospace, Menlo, monospace; }
+
   /* ---------- KNOW-HOW ---------- */
   .know-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .know {
@@ -602,6 +628,22 @@
     </div>
   </div>
 
+  <!-- ================= FUJI WATCHLIST ================= -->
+  <div class="section">
+    <div class="sec-head"><span class="bar"></span><h2>出發前睇片做功課</h2><span class="en">YOUTUBE WATCHLIST</span></div>
+    <div class="sec-sub">8 條全部 2026-12-13 oembed 逐條驗證現存影片・點圖直開——首兩條係必睇（中文行程＋鑽石富士實拍），LIVE camera 條出發朝早開嚟查天氣。</div>
+    <div class="yt-grid">
+<a class="yt" href="https://www.youtube.com/watch?v=aGjs-5qSch8" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/aGjs-5qSch8/hqdefault.jpg" alt="富士山一日游｜6個黃金打卡點（山中湖／忍野八海／河口湖／新倉山）【中文】"><span class="play"></span></span><span><span class="tt">富士山一日游｜6個黃金打卡點（山中湖／忍野八海／河口湖／新倉山）【中文】</span><span class="ch">Emily Chong</span><span class="url">youtube.com/watch?v=aGjs-5qSch8</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=cJ4_-wuP0QQ" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/cJ4_-wuP0QQ/hqdefault.jpg" alt="冬の山中湖 ダイヤモンド富士（花の都公園第2駐車場實拍）"><span class="play"></span></span><span><span class="tt">冬の山中湖 ダイヤモンド富士（花の都公園第2駐車場實拍）</span><span class="ch">azumaya yamanakako TV</span><span class="url">youtube.com/watch?v=cJ4_-wuP0QQ</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=eqi0-kH9BNI" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/eqi0-kH9BNI/hqdefault.jpg" alt="富士5合目・河口湖・忍野八海 2泊3日完全ガイド"><span class="play"></span></span><span><span class="tt">富士5合目・河口湖・忍野八海 2泊3日完全ガイド</span><span class="ch">48 Metro quadro</span><span class="url">youtube.com/watch?v=eqi0-kH9BNI</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=H46R7BQBQjI" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/H46R7BQBQjI/hqdefault.jpg" alt="世界遺産富士山麓・山中湖と忍野八海を巡るモデルコース"><span class="play"></span></span><span><span class="tt">世界遺産富士山麓・山中湖と忍野八海を巡るモデルコース</span><span class="ch">白石ひとり旅ちゃんねる</span><span class="url">youtube.com/watch?v=H46R7BQBQjI</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=IJ3RhJwr7M8" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/IJ3RhJwr7M8/hqdefault.jpg" alt="白糸ノ滝・富士宮 官方4K PV（D2 白糸之瀧預習）"><span class="play"></span></span><span><span class="tt">白糸ノ滝・富士宮 官方4K PV（D2 白糸之瀧預習）</span><span class="ch">静岡県富士宮市</span><span class="url">youtube.com/watch?v=IJ3RhJwr7M8</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=ZWiRpUCPH8k" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/ZWiRpUCPH8k/hqdefault.jpg" alt="新倉山忠霊塔 LIVE カメラ（富士吉田市官方・出發朝早查天氣）"><span class="play"></span></span><span><span class="tt">新倉山忠霊塔 LIVE カメラ（富士吉田市官方・出發朝早查天氣）</span><span class="ch">ふじよしだ観光公式</span><span class="url">youtube.com/watch?v=ZWiRpUCPH8k</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=97XU92gNEIM" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/97XU92gNEIM/hqdefault.jpg" alt="日本落雪開車交通法例——雪胎幾時要用【粵語中字】"><span class="play"></span></span><span><span class="tt">日本落雪開車交通法例——雪胎幾時要用【粵語中字】</span><span class="ch">沖繩Oki-Family 日本在地香港人</span><span class="url">youtube.com/watch?v=97XU92gNEIM</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=dOkfnFlsw0k" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/dOkfnFlsw0k/hqdefault.jpg" alt="租車雪胎・雪鏈全攻略＋雪地駕駛技巧"><span class="play"></span></span><span><span class="tt">租車雪胎・雪鏈全攻略＋雪地駕駛技巧</span><span class="ch">日旅攻略王</span><span class="url">youtube.com/watch?v=dOkfnFlsw0k</span></span></a>
+    </div>
+  </div>
+
   <div class="credits">航班時刻 FlightAware/Trip.com 三源核實（12-23／12-30 當日排班出發前兩週再確認）・租車／雪胎／ETC／還車費 Nippon・Toyota・Times 官網 2026-12 實查・景點開放時間／價錢各官方網站 2026-12 實查・鑽石富士時刻＝山中湖觀光協會官方・可見率＝富士市 35 年定點觀測（fujiside）。</div>
   <div class="footer">
     <span class="big">🗻 冬こそ富士・深度影山慢遊 ♨️</span>
@@ -837,6 +879,18 @@
         <li><b>🟡 本週</b>：④ マースガーデンウッド D1 晚餐＋3 日早餐 plan 追加 ⑤ 朋友麥苗（大森）12/28 午市：12/21（一）0:00（日本時間）TableCheck 開搶——同 omakase 二揀一先好搶 ⑥ 富士回遊 12/27 車票（如揀「河口湖還車 Plan B」）⑦ Skyliner 12/30 13:45 班（網上／上野站買）</li>
         <li><b>🟢 出發前</b>：⑧ 12/26 朝查すばるライン開通狀態（山梨県道路公社）⑨ 每朝出發前 live camera 習慣（山中湖絶景くん／Fujisan NAVI）⑩ 旅遊保＋租車免賠額（excess）保 ⑪ 現金：硬幣 ¥5,000＋紙幣 ¥20,000 ⑫ CX504/CX521 當日時刻再核（cathay.com flight-status）</li>
       </ul>
+    </div>
+  </div>
+
+  <!-- ================= TOKYO WATCHLIST ================= -->
+  <div class="section">
+    <div class="sec-head"><span class="bar"></span><h2>出發前睇片做功課・東京篇</h2><span class="en">YOUTUBE WATCHLIST</span></div>
+    <div class="sec-sub">4 條 2026-12-13 oembed 驗證現存——食位三條＋丸之內燈飾一條。</div>
+    <div class="yt-grid">
+<a class="yt" href="https://www.youtube.com/watch?v=vPdh8nH1KWY" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/vPdh8nH1KWY/hqdefault.jpg" alt="人形町今半 壽喜燒實拍（本店體驗）"><span class="play"></span></span><span><span class="tt">人形町今半 壽喜燒實拍（本店體驗）</span><span class="ch">美味しんブログ Delicious blog</span><span class="url">youtube.com/watch?v=vPdh8nH1KWY</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=OyVxVVYv9Gs" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/OyVxVVYv9Gs/hqdefault.jpg" alt="池袋・麺創房無敵家 行列豚骨實拍"><span class="play"></span></span><span><span class="tt">池袋・麺創房無敵家 行列豚骨實拍</span><span class="ch">ガソリンラーメンTV</span><span class="url">youtube.com/watch?v=OyVxVVYv9Gs</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=10rSemz6E1s" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/10rSemz6E1s/hqdefault.jpg" alt="築地場外市場 8 選食播（朝食掃街預習）"><span class="play"></span></span><span><span class="tt">築地場外市場 8 選食播（朝食掃街預習）</span><span class="ch">ホテログ</span><span class="url">youtube.com/watch?v=10rSemz6E1s</span></span></a>
+<a class="yt" href="https://www.youtube.com/watch?v=o2nlE2LCDBw" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/o2nlE2LCDBw/hqdefault.jpg" alt="丸之內イルミネーション 2026-2027 4K散步"><span class="play"></span></span><span><span class="tt">丸之內イルミネーション 2026-2027 4K散步</span><span class="ch">Tokyo Lonely Walker</span><span class="url">youtube.com/watch?v=o2nlE2LCDBw</span></span></a>
     </div>
   </div>
 
